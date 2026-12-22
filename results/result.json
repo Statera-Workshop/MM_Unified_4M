@@ -1,0 +1,17 @@
+{
+ "name": "mm_fourm",
+ "group": "MM_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "linear-probe test mAP (RGB-D tokens)",
+ "value": 0.7603,
+ "chance": 0.7211,
+ "first10_loss": 8.20999,
+ "last10_loss": 6.08752,
+ "gpu_h": 0.021,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-22 13:39",
+ "notes": "4M (Mizrahi et al. 2023) reduced: modalities tokenised by k-means codebooks (RGB 16 x 16 patches -> 512 codes, depth patches -> 256), a random visible token budget across modalities, encoder-decoder transformer predicting the discrete tokens of masked patches; 3000 train / 1000 test frames, presence [0.8880000114440918, 0.23399999737739563, 0.1550000011920929]; seed 777"
+}
